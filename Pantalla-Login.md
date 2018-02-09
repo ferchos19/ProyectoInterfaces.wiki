@@ -1,0 +1,1 @@
+Esta es la pantalla en la que el usuario deberá completar los campos que se piden para poder acceder a su cuenta dentro de nuestra aplicación.
